@@ -60,18 +60,18 @@ post_install do |installer|
       config.build_settings['VALIDATE_PRODUCT'] = 'YES'
       config.build_settings['STRIP_SWIFT_SYMBOLS'] = 'NO'
       
-      # Permissions (permission_handler)
+      # Permissions (permission_handler). Enable only what the app requests
+      # through permission_handler (Permission.camera/microphone/notification);
+      # location goes through geolocator and photos through image_picker's
+      # system picker. Each enabled flag compiles that iOS API into the binary
+      # and App Review expects a matching, accurate purpose string.
+      # Missing CAMERA made the camera report "denied" without ever prompting
+      # (App Review 2.1(a)); missing NOTIFICATIONS did the same for push status.
       config.build_settings['GCC_PREPROCESSOR_DEFINITIONS'] ||= [
         '$(inherited)',
-        # Without this, permission_handler reports the camera as denied
-        # without ever prompting, so the camera never opens (App Review 2.1(a)).
         'PERMISSION_CAMERA=1',
-        'PERMISSION_PHOTOS=1',
         'PERMISSION_MICROPHONE=1',
-        'PERMISSION_LOCATION=1',
-        'PERMISSION_LOCATION_ALWAYS=1',
-        'PERMISSION_LOCATION_WHENINUSE=1',
-        'PERMISSION_MEDIA_LIBRARY=1',
+        'PERMISSION_NOTIFICATIONS=1',
       ]
     end
   end
