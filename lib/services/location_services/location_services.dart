@@ -43,12 +43,12 @@ class LocationService {
     appLog('Current permission status: $permission');
 
     if (permission == LocationPermission.denied) {
-      // Show prominent disclosure before requesting permission
-      bool userConsented = await _showLocationDisclosureDialog();
-      if (!userConsented) {
-        appLog('User declined location disclosure');
-        return;
-      }
+      // Prominent disclosure (Google Play) before the system prompt. It is
+      // informational only: it has a single "Continue" button and always
+      // leads to the system permission request, where the user decides.
+      // App Review (5.1.1(iv)) rejects "Allow"/"Deny" pre-prompts and any
+      // way to skip the system request from here.
+      await _showLocationDisclosureDialog();
 
       permission = await Geolocator.requestPermission();
       if (permission == LocationPermission.denied) {
@@ -67,15 +67,14 @@ class LocationService {
   }
 
   /// Prominent disclosure dialog for location data collection (Google Play policy requirement)
-  Future<bool> _showLocationDisclosureDialog() async {
-    return await Get.dialog<bool>(
+  Future<void> _showLocationDisclosureDialog() async {
+    await Get.dialog<bool>(
           DsDialog(
             title: 'locationAccessRequired'.tr,
             tone: DsDialogTone.info,
             icon: LucideIcons.mapPin,
             barrierDismissible: false,
-            confirmLabel: 'allow'.tr,
-            cancelLabel: 'deny'.tr,
+            confirmLabel: 'continuee'.tr,
             content: Column(
               mainAxisSize: MainAxisSize.min,
               crossAxisAlignment: CrossAxisAlignment.start,
@@ -101,8 +100,7 @@ class LocationService {
           ),
           barrierDismissible: false,
           barrierColor: Colors.black.withValues(alpha: 0.25),
-        ) ??
-        false;
+        );
   }
 
   Widget _disclosureBullet(String text) {

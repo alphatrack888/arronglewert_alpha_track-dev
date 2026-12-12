@@ -4,6 +4,37 @@ class AppTranslation extends Translations {
   @override
   Map<String, Map<String, String>> get keys => {
     'english': {
+      // Account deletion (App Store 5.1.1(v))
+      'deleteAccSub':
+          'This permanently deletes your AlphaTrack account. It cannot be undone.',
+      'deleteAccPoint1':
+          'Your name, email, phone number and profile photo are erased.',
+      'deleteAccPoint2':
+          'You are signed out on all devices and can no longer log in.',
+      'deleteAccPoint3':
+          'You stop receiving notifications.',
+      'deleteAccPoint4':
+          'Work records your employer is required to keep (such as hours worked, leave and payroll) stay with your employer without your personal details.',
+      'deleteAccPasswordHint':
+          'Enter your password to confirm',
+      'deleteAccButton':
+          'Delete my account',
+      'deleteAccConfirmTitle':
+          'Delete your account?',
+      'deleteAccConfirmBody':
+          'Your account will be permanently deleted. This cannot be undone.',
+      'deleteAccDone':
+          'Your account has been deleted.',
+      'deleteAccWrongPassword':
+          'Incorrect password. Please try again.',
+      'deleteAccSessionExpired':
+          'Your session has expired. Please log in again, then delete your account.',
+      'deleteAccFailed':
+          'Could not delete your account. Please try again.',
+      'deleteAccSignInFirst':
+          'Please log in to delete your account.',
+      'deleteAccEnterPassword':
+          'Please enter your password.',
       // Employee access requests (replaces self sign-up)
       'requestAccess': 'Request Access',
       'accessReqSub':
@@ -750,6 +781,37 @@ class AppTranslation extends Translations {
       'submitting': 'Submitting...',
     },
     'german': {
+      // Account deletion (App Store 5.1.1(v))
+      'deleteAccSub':
+          'Damit wird Ihr AlphaTrack-Konto dauerhaft gelöscht. Dies kann nicht rückgängig gemacht werden.',
+      'deleteAccPoint1':
+          'Ihr Name, Ihre E-Mail, Telefonnummer und Ihr Profilfoto werden gelöscht.',
+      'deleteAccPoint2':
+          'Sie werden auf allen Geräten abgemeldet und können sich nicht mehr anmelden.',
+      'deleteAccPoint3':
+          'Sie erhalten keine Benachrichtigungen mehr.',
+      'deleteAccPoint4':
+          'Arbeitsunterlagen, die Ihr Arbeitgeber aufbewahren muss (z. B. Arbeitszeiten, Urlaub und Lohnabrechnungen), verbleiben ohne Ihre persönlichen Daten beim Arbeitgeber.',
+      'deleteAccPasswordHint':
+          'Passwort zur Bestätigung eingeben',
+      'deleteAccButton':
+          'Mein Konto löschen',
+      'deleteAccConfirmTitle':
+          'Konto löschen?',
+      'deleteAccConfirmBody':
+          'Ihr Konto wird dauerhaft gelöscht. Dies kann nicht rückgängig gemacht werden.',
+      'deleteAccDone':
+          'Ihr Konto wurde gelöscht.',
+      'deleteAccWrongPassword':
+          'Falsches Passwort. Bitte versuchen Sie es erneut.',
+      'deleteAccSessionExpired':
+          'Ihre Sitzung ist abgelaufen. Bitte melden Sie sich erneut an und löschen Sie dann Ihr Konto.',
+      'deleteAccFailed':
+          'Ihr Konto konnte nicht gelöscht werden. Bitte versuchen Sie es erneut.',
+      'deleteAccSignInFirst':
+          'Bitte melden Sie sich an, um Ihr Konto zu löschen.',
+      'deleteAccEnterPassword':
+          'Bitte geben Sie Ihr Passwort ein.',
       // Employee access requests (replaces self sign-up)
       'requestAccess': 'Zugang anfragen',
       'accessReqSub':
@@ -1528,6 +1590,37 @@ class AppTranslation extends Translations {
       'submitting': 'Wird eingereicht...',
     },
     'arabic': {
+      // Account deletion (App Store 5.1.1(v))
+      'deleteAccSub':
+          'سيؤدي هذا إلى حذف حسابك في AlphaTrack نهائيًا. لا يمكن التراجع عن ذلك.',
+      'deleteAccPoint1':
+          'يتم مسح اسمك وبريدك الإلكتروني ورقم هاتفك وصورة ملفك الشخصي.',
+      'deleteAccPoint2':
+          'يتم تسجيل خروجك من جميع الأجهزة ولن تتمكن من تسجيل الدخول مرة أخرى.',
+      'deleteAccPoint3':
+          'لن تتلقى أي إشعارات بعد الآن.',
+      'deleteAccPoint4':
+          'سجلات العمل التي يلزم صاحب العمل الاحتفاظ بها (مثل ساعات العمل والإجازات والرواتب) تبقى لدى صاحب العمل دون بياناتك الشخصية.',
+      'deleteAccPasswordHint':
+          'أدخل كلمة المرور للتأكيد',
+      'deleteAccButton':
+          'حذف حسابي',
+      'deleteAccConfirmTitle':
+          'حذف حسابك؟',
+      'deleteAccConfirmBody':
+          'سيتم حذف حسابك نهائيًا. لا يمكن التراجع عن ذلك.',
+      'deleteAccDone':
+          'تم حذف حسابك.',
+      'deleteAccWrongPassword':
+          'كلمة المرور غير صحيحة. يرجى المحاولة مرة أخرى.',
+      'deleteAccSessionExpired':
+          'انتهت جلستك. يرجى تسجيل الدخول مرة أخرى ثم حذف حسابك.',
+      'deleteAccFailed':
+          'تعذّر حذف حسابك. يرجى المحاولة مرة أخرى.',
+      'deleteAccSignInFirst':
+          'يرجى تسجيل الدخول لحذف حسابك.',
+      'deleteAccEnterPassword':
+          'يرجى إدخال كلمة المرور.',
       // Employee access requests (replaces self sign-up)
       'requestAccess': 'طلب الوصول',
       'accessReqSub':
@@ -2260,6 +2353,37 @@ class AppTranslation extends Translations {
       'submitting': 'جارٍ الإرسال...',
     },
     'romanian': {
+      // Account deletion (App Store 5.1.1(v))
+      'deleteAccSub':
+          'Contul tău AlphaTrack va fi șters definitiv. Acțiunea nu poate fi anulată.',
+      'deleteAccPoint1':
+          'Numele, e-mailul, numărul de telefon și fotografia de profil sunt șterse.',
+      'deleteAccPoint2':
+          'Ești deconectat de pe toate dispozitivele și nu te mai poți autentifica.',
+      'deleteAccPoint3':
+          'Nu mai primești notificări.',
+      'deleteAccPoint4':
+          'Evidențele de muncă pe care angajatorul este obligat să le păstreze (ore lucrate, concedii, salarizare) rămân la angajator fără datele tale personale.',
+      'deleteAccPasswordHint':
+          'Introdu parola pentru confirmare',
+      'deleteAccButton':
+          'Șterge contul meu',
+      'deleteAccConfirmTitle':
+          'Ștergi contul?',
+      'deleteAccConfirmBody':
+          'Contul tău va fi șters definitiv. Acțiunea nu poate fi anulată.',
+      'deleteAccDone':
+          'Contul tău a fost șters.',
+      'deleteAccWrongPassword':
+          'Parolă incorectă. Încearcă din nou.',
+      'deleteAccSessionExpired':
+          'Sesiunea a expirat. Autentifică-te din nou, apoi șterge contul.',
+      'deleteAccFailed':
+          'Contul nu a putut fi șters. Încearcă din nou.',
+      'deleteAccSignInFirst':
+          'Autentifică-te pentru a-ți șterge contul.',
+      'deleteAccEnterPassword':
+          'Introdu parola.',
       // Employee access requests (replaces self sign-up)
       'requestAccess': 'Solicită acces',
       'accessReqSub':

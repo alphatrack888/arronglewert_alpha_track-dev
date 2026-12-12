@@ -16,6 +16,7 @@ class ApiUrls {
   static const String forgotPassword = "$baseUrl/auth/forget-password";
   static const String resetPassword = "$baseUrl/auth/reset-password";
   static const String changePasswrod = "$baseUrl/auth/change-password";
+  static const String deleteAccount = "$baseUrl/auth/delete-account";
 
   static const String allProject = "$baseUrl/project";
   static const String projectStanding = "$baseUrl/project/standing";

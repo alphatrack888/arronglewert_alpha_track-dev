@@ -34,6 +34,7 @@ import 'package:alpha_track/screens/profile_screen/profile_screen_main/profile_s
 import 'package:alpha_track/screens/profile_screen/settings_screen/change_pasword/change_password_screen.dart';
 import 'package:alpha_track/screens/profile_screen/settings_screen/privacy_policy/privacy_policy_screen.dart';
 import 'package:alpha_track/screens/profile_screen/settings_screen/setting_screen.dart';
+import 'package:alpha_track/screens/profile_screen/settings_screen/delete_account/delete_account_screen.dart';
 import 'package:alpha_track/screens/splash_screen/splash_screen.dart';
 import 'package:get/get.dart';
 
@@ -87,6 +88,7 @@ class AppRoute {
   static const String settingScreen = "/settingScreen";
   static const String changePasswordScreen = "/changePasswordScreen";
   static const String privacyPolicyScreen = "/privacyPolicyScreen";
+  static const String deleteAccountScreen = "/deleteAccountScreen";
 
   //! Notificaiton Screen
   static const String notificationScreen = "/notificationScreen";
@@ -304,6 +306,12 @@ class AppRoute {
       page: () => ChangePasswordScreen(),
       transition: Transition.rightToLeftWithFade,
       binding: ProfileScreenBindings(),
+      middlewares: [InternetCheckMiddleWare()],
+    ),
+    GetPage(
+      name: AppRoute.deleteAccountScreen,
+      page: () => const DeleteAccountScreen(),
+      transition: Transition.rightToLeftWithFade,
       middlewares: [InternetCheckMiddleWare()],
     ),
     GetPage(
