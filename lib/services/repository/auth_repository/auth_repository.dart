@@ -16,54 +16,6 @@ class AuthRepository {
   ApiServices apiServices = ApiServices.instance;
   StorageServices storageServices = StorageServices.instance;
 
-  //! Register Employee (Create Account)
-  //
-  // NOTE: the backend register endpoint/contract is unconfirmed (see
-  // [ApiUrls.register]). On success the backend is expected to send a
-  // verification OTP, so we route to the OTP screen with screen=createAccount
-  // (matches the resend-OTP authType and the account-verify path in
-  // [otpVerification]). Adjust the request/response shape once the API is known.
-  Future<bool> registerEmployee({
-    required String name,
-    required String email,
-    required String contactNumber,
-    required String designation,
-    required String password,
-    required String confirmPassword,
-  }) async {
-    try {
-      final response = await apiServices.apiPostServices(
-        url: ApiUrls.register,
-        body: {
-          "name": name,
-          "email": email,
-          "contactNumber": contactNumber,
-          "designation": designation,
-          "password": password,
-          "confirmPassword": confirmPassword,
-        },
-      );
-      if (response != null && response["success"] == true) {
-        Get.toNamed(
-          AppRoute.otpVerificationScreen,
-          arguments: {"email": email, "screen": "createAccount"},
-        );
-        AppSnackBar.customMessage(
-          response["message"] ?? "We have sent an OTP to your email",
-          color: AppColors.mediumBlue,
-        );
-        return true;
-      } else {
-        AppSnackBar.error(response?["message"] ?? "Account creation failed");
-        return false;
-      }
-    } catch (e) {
-      appLog("Register error: $e");
-      AppSnackBar.error("An error occurred during account creation");
-      return false;
-    }
-  }
-
   //! Login Employee
   Future<bool> loginEmployee({
     required String email,

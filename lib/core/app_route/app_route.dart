@@ -7,7 +7,10 @@ import 'package:alpha_track/screens/auth_screen/forgot_password_screen/forgot_pa
 import 'package:alpha_track/screens/auth_screen/login_screen/login_screen.dart';
 import 'package:alpha_track/screens/auth_screen/otp_verificaiton_screen/otp_verification_screen.dart';
 import 'package:alpha_track/screens/auth_screen/reset_password_screen/reset_password_screen.dart';
-import 'package:alpha_track/screens/auth_screen/signup_screen/signup_screen.dart';
+import 'package:alpha_track/screens/auth_screen/access_request_screen/access_request_otp_screen.dart';
+import 'package:alpha_track/screens/auth_screen/access_request_screen/access_request_screen.dart';
+import 'package:alpha_track/screens/auth_screen/access_request_screen/access_request_sent_screen.dart';
+import 'package:alpha_track/screens/auth_screen/access_request_screen/controller/access_request_controller.dart';
 import 'package:alpha_track/screens/bottom_navigation/bottom_navigation_screen.dart';
 import 'package:alpha_track/screens/break_screen/break_screen/break_screen.dart';
 import 'package:alpha_track/screens/break_screen/leave_screen/leave_schedule_screen.dart';
@@ -31,6 +34,7 @@ import 'package:alpha_track/screens/profile_screen/profile_screen_main/profile_s
 import 'package:alpha_track/screens/profile_screen/settings_screen/change_pasword/change_password_screen.dart';
 import 'package:alpha_track/screens/profile_screen/settings_screen/privacy_policy/privacy_policy_screen.dart';
 import 'package:alpha_track/screens/profile_screen/settings_screen/setting_screen.dart';
+import 'package:alpha_track/screens/profile_screen/settings_screen/delete_account/delete_account_screen.dart';
 import 'package:alpha_track/screens/splash_screen/splash_screen.dart';
 import 'package:get/get.dart';
 
@@ -44,7 +48,11 @@ class AppRoute {
   static const String onboardingScreenTwo = "/onboardingScreenTwo";
   static const String onboardingScreenFinal = "/onboardingScreenFinal";
   static const String loginScreen = "/loginScreen";
-  static const String signupScreen = "/signupScreen";
+  // Self sign-up was removed: companies create employee accounts. People
+  // without an account send their company an access request instead.
+  static const String accessRequestScreen = "/accessRequestScreen";
+  static const String accessRequestOtpScreen = "/accessRequestOtpScreen";
+  static const String accessRequestSentScreen = "/accessRequestSentScreen";
   static const String forgotPasswordScreen = "/forgotPasswordScreen";
   static const String otpVerificationScreen = "/otpVerificationScreen";
 
@@ -80,6 +88,7 @@ class AppRoute {
   static const String settingScreen = "/settingScreen";
   static const String changePasswordScreen = "/changePasswordScreen";
   static const String privacyPolicyScreen = "/privacyPolicyScreen";
+  static const String deleteAccountScreen = "/deleteAccountScreen";
 
   //! Notificaiton Screen
   static const String notificationScreen = "/notificationScreen";
@@ -122,10 +131,26 @@ class AppRoute {
       middlewares: [InternetCheckMiddleWare()],
     ),
     GetPage(
-      name: AppRoute.signupScreen,
-      page: () => SignupScreen(),
+      name: AppRoute.accessRequestScreen,
+      page: () => AccessRequestScreen(),
+      // Fresh controller per visit; it stays alive while the code screen
+      // is pushed on top and is disposed when the flow's routes are removed.
+      binding: BindingsBuilder(() {
+        Get.lazyPut<AccessRequestController>(() => AccessRequestController());
+      }),
       transition: Transition.rightToLeftWithFade,
       middlewares: [InternetCheckMiddleWare()],
+    ),
+    GetPage(
+      name: AppRoute.accessRequestOtpScreen,
+      page: () => AccessRequestOtpScreen(),
+      transition: Transition.rightToLeftWithFade,
+      middlewares: [InternetCheckMiddleWare()],
+    ),
+    GetPage(
+      name: AppRoute.accessRequestSentScreen,
+      page: () => const AccessRequestSentScreen(),
+      transition: Transition.rightToLeftWithFade,
     ),
     GetPage(
       name: AppRoute.otpVerificationScreen,
@@ -281,6 +306,12 @@ class AppRoute {
       page: () => ChangePasswordScreen(),
       transition: Transition.rightToLeftWithFade,
       binding: ProfileScreenBindings(),
+      middlewares: [InternetCheckMiddleWare()],
+    ),
+    GetPage(
+      name: AppRoute.deleteAccountScreen,
+      page: () => const DeleteAccountScreen(),
+      transition: Transition.rightToLeftWithFade,
       middlewares: [InternetCheckMiddleWare()],
     ),
     GetPage(

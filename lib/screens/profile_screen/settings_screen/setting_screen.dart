@@ -5,7 +5,6 @@ import 'package:alpha_track/utils/app_string/app_string.dart';
 import 'package:alpha_track/utils/app_text_styles/app_text_styles.dart';
 import 'package:alpha_track/widgets/ds/ds_auth_header.dart';
 import 'package:alpha_track/widgets/ds/ds_card.dart';
-import 'package:alpha_track/widgets/ds/ds_dialog.dart';
 import 'package:flutter/material.dart';
 import 'package:flutter_svg/flutter_svg.dart';
 import 'package:lucide_icons_flutter/lucide_icons.dart';
@@ -55,18 +54,8 @@ class SettingScreen extends StatelessWidget {
                       label: AppString.deleteAccount.tr,
                       iconColor: AppColors.danger,
                       iconBackground: AppColors.danger.withValues(alpha: 0.1),
-                      onTap: () async {
-                        final confirmed = await DsDialog.confirm(
-                          title: AppString.deleteAccount.tr,
-                          message: AppString.areyouSuretoDeleteAccount.tr,
-                          confirmLabel: AppString.deleteAccount.tr,
-                          cancelLabel: AppString.cancel.tr,
-                          icon: LucideIcons.trash2,
-                        );
-                        if (confirmed) {
-                          // TODO: wire account deletion to the backend.
-                        }
-                      },
+                      onTap: () =>
+                          Get.toNamed(AppRoute.deleteAccountScreen),
                     ),
                   ],
                 ),

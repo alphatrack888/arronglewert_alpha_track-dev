@@ -16,7 +16,6 @@ class AppString {
   static const String readyToGetStarted = "readyToGetStarted";
   static const String toUnlockAllFeatures = "toUnlockAllFeatures";
   static const String login = "login";
-  static const String signUp = "signUp";
   static const String continueAsGuest = "continueAsGuest";
   static const String loginToAccessYourTime = "loginToAccessYourTime";
   static const String email = "email";

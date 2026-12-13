@@ -113,6 +113,29 @@ class LoginScreen extends StatelessWidget {
                   onTap: () => controller.loginEmployee(),
                 ),
               ),
+              const SizedBox(height: 20),
+              //! No account yet: ask the company for one
+              Row(
+                mainAxisAlignment: MainAxisAlignment.center,
+                children: [
+                  Text(
+                    AppString.dontHaveAnAccount.tr,
+                    style: AppTextStyles.body
+                        .copyWith(color: AppColors.textSecondary),
+                  ),
+                  const SizedBox(width: 5),
+                  InkWell(
+                    onTap: () => Get.toNamed(AppRoute.accessRequestScreen),
+                    splashColor: Colors.transparent,
+                    highlightColor: Colors.transparent,
+                    child: Text(
+                      'requestAccess'.tr,
+                      style: AppTextStyles.bodySemibold
+                          .copyWith(color: AppColors.primary),
+                    ),
+                  ),
+                ],
+              ),
             ],
           ),
         ),

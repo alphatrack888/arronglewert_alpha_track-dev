@@ -54,12 +54,12 @@ class OnboardingScreenFinal extends StatelessWidget {
                 },
               ),
               const SizedBox(height: 14),
-              //! Create Account
+              //! Request Access (accounts are created by the company)
               SecondaryButton(
-                label: AppString.signUp,
+                label: 'requestAccess',
                 onTap: () async {
                   await StorageServices.instance.setOnboardScreen();
-                  Get.toNamed(AppRoute.signupScreen);
+                  Get.toNamed(AppRoute.accessRequestScreen);
                 },
               ),
               const SizedBox(height: 18),

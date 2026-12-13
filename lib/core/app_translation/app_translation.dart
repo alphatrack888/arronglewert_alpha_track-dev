@@ -4,6 +4,91 @@ class AppTranslation extends Translations {
   @override
   Map<String, Map<String, String>> get keys => {
     'english': {
+      // Account deletion (App Store 5.1.1(v))
+      'deleteAccSub':
+          'This permanently deletes your AlphaTrack account. It cannot be undone.',
+      'deleteAccPoint1':
+          'Your name, email, phone number and profile photo are erased.',
+      'deleteAccPoint2':
+          'You are signed out on all devices and can no longer log in.',
+      'deleteAccPoint3':
+          'You stop receiving notifications.',
+      'deleteAccPoint4':
+          'Work records your employer is required to keep (such as hours worked, leave and payroll) stay with your employer without your personal details.',
+      'deleteAccPasswordHint':
+          'Enter your password to confirm',
+      'deleteAccButton':
+          'Delete my account',
+      'deleteAccConfirmTitle':
+          'Delete your account?',
+      'deleteAccConfirmBody':
+          'Your account will be permanently deleted. This cannot be undone.',
+      'deleteAccDone':
+          'Your account has been deleted.',
+      'deleteAccWrongPassword':
+          'Incorrect password. Please try again.',
+      'deleteAccSessionExpired':
+          'Your session has expired. Please log in again, then delete your account.',
+      'deleteAccFailed':
+          'Could not delete your account. Please try again.',
+      'deleteAccSignInFirst':
+          'Please log in to delete your account.',
+      'deleteAccEnterPassword':
+          'Please enter your password.',
+      // Employee access requests (replaces self sign-up)
+      'requestAccess': 'Request Access',
+      'accessReqSub':
+          'Your company creates your account. Send them a request and you will get your login details by email once they approve it.',
+      'accessReqCompanyEmail': 'Company email',
+      'accessReqCompanyEmailHint': 'Email your company signs in with',
+      'accessReqCompanyEmailHelp':
+          'Ask your manager for the email your company uses to sign in to AlphaTrack.',
+      'accessReqYourEmail': 'Your email',
+      'accessReqDesignationOptional': 'Designation (optional)',
+      'accessReqMessage': 'Message to the company (optional)',
+      'accessReqMessageHint': 'e.g. I am the new driver starting Monday',
+      'accessReqSend': 'Send Request',
+      'accessReqCodeSent': 'We sent a verification code to your email.',
+      'accessReqVerifyTitle': 'Verify your email',
+      'accessReqVerifySub':
+          'Enter the 6-digit code we sent to @email. Your request goes to the company once your email is verified.',
+      'accessReqVerifyButton': 'Verify & Send',
+      'accessReqResendIn': 'Resend code in @seconds s',
+      'accessReqSentTitle': 'Request sent',
+      'accessReqSentBody':
+          'Your request has been sent to @company. Once they approve it, you will receive your login details at @email.',
+      'accessReqYourCompany': 'your company',
+      'accessReqBackToLogin': 'Back to Login',
+      'accessReqErrCompanyEmail':
+          'Please enter your company\'s email address.',
+      'accessReqErrName': 'Please enter your full name.',
+      'accessReqErrEmail': 'Please enter a valid email address.',
+      'accessReqErrSameEmail':
+          'Your email must be different from the company email.',
+      'accessReqErrPhone': 'Please enter a valid phone number.',
+      'accessReqErrInvalid':
+          'Some details are not valid. Please check the form.',
+      'accessReqErrCompanyNotFound':
+          'No company found with this email. Please check the email your company uses to sign in.',
+      'accessReqErrAccountExists':
+          'An account with this email already exists. Please log in instead.',
+      'accessReqErrBlocked':
+          'This company is not accepting access requests from this email.',
+      'accessReqErrPending':
+          'You already have a pending request. Please wait for the company to respond.',
+      'accessReqErrInProgress':
+          'Your request is already being sent. Please try again in a moment.',
+      'accessReqErrNotAwaiting':
+          'This request is no longer waiting for verification. Please send it again.',
+      'accessReqErrOtpInvalid': 'Incorrect code. Please try again.',
+      'accessReqErrOtpExpired':
+          'This code has expired. Please request a new one.',
+      'accessReqErrOtpAttempts':
+          'Too many incorrect codes. Please request a new one.',
+      'accessReqErrResendCooldown':
+          'Please wait a moment before requesting a new code.',
+      'accessReqErrTooMany':
+          'Too many attempts. Please try again later.',
       'success': 'Success',
       'overview': 'Overview',
       'onbReady': 'Ready to get started?',
@@ -25,12 +110,9 @@ class AppTranslation extends Translations {
           'Create a new password for your account related to this email address',
       'loginSub':
           'Log in to access your time tracking and project management dashboard',
-      'signupSub':
-          'Enter your email and create password. We will send you a link to verify your account.',
       'enterPassword': 'Enter password',
       'forgotPasswordQ': 'Forgot Password?',
       'signIn': 'Sign In',
-      'createAccount': 'Create Account',
       'vPleaseEnterEmail': 'Please enter your email',
       'vFillAllFields': 'Please fill all fields',
       'vValidEmail': 'Please enter a valid email address',
@@ -46,8 +128,6 @@ class AppTranslation extends Translations {
       'otpResendFailed': 'Failed to resend OTP',
       'otpResendError': 'An error occurred while resending OTP',
       'passwordResetOk': 'Password reset successfully',
-      'signupAdminOnly':
-          'Accounts are created by your administrator. Please contact your admin to get access.',
       'takeABreak': 'Take a Break',
       'stopSession': 'Stop Session',
       'onBreak': 'ON BREAK',
@@ -400,7 +480,6 @@ class AppTranslation extends Translations {
       'toUnlockAllFeatures':
           'To unlock all features and start tracking your time, please log in or sign up!',
       'login': 'Login',
-      'signUp': 'Sign Up',
       'continueAsGuest': 'Continue As A Guest',
       'loginToAccessYourTime':
           'Log in to access your time tracking and project management dashboard.',
@@ -702,6 +781,97 @@ class AppTranslation extends Translations {
       'submitting': 'Submitting...',
     },
     'german': {
+      // Account deletion (App Store 5.1.1(v))
+      'deleteAccSub':
+          'Damit wird Ihr AlphaTrack-Konto dauerhaft gelöscht. Dies kann nicht rückgängig gemacht werden.',
+      'deleteAccPoint1':
+          'Ihr Name, Ihre E-Mail, Telefonnummer und Ihr Profilfoto werden gelöscht.',
+      'deleteAccPoint2':
+          'Sie werden auf allen Geräten abgemeldet und können sich nicht mehr anmelden.',
+      'deleteAccPoint3':
+          'Sie erhalten keine Benachrichtigungen mehr.',
+      'deleteAccPoint4':
+          'Arbeitsunterlagen, die Ihr Arbeitgeber aufbewahren muss (z. B. Arbeitszeiten, Urlaub und Lohnabrechnungen), verbleiben ohne Ihre persönlichen Daten beim Arbeitgeber.',
+      'deleteAccPasswordHint':
+          'Passwort zur Bestätigung eingeben',
+      'deleteAccButton':
+          'Mein Konto löschen',
+      'deleteAccConfirmTitle':
+          'Konto löschen?',
+      'deleteAccConfirmBody':
+          'Ihr Konto wird dauerhaft gelöscht. Dies kann nicht rückgängig gemacht werden.',
+      'deleteAccDone':
+          'Ihr Konto wurde gelöscht.',
+      'deleteAccWrongPassword':
+          'Falsches Passwort. Bitte versuchen Sie es erneut.',
+      'deleteAccSessionExpired':
+          'Ihre Sitzung ist abgelaufen. Bitte melden Sie sich erneut an und löschen Sie dann Ihr Konto.',
+      'deleteAccFailed':
+          'Ihr Konto konnte nicht gelöscht werden. Bitte versuchen Sie es erneut.',
+      'deleteAccSignInFirst':
+          'Bitte melden Sie sich an, um Ihr Konto zu löschen.',
+      'deleteAccEnterPassword':
+          'Bitte geben Sie Ihr Passwort ein.',
+      // Employee access requests (replaces self sign-up)
+      'requestAccess': 'Zugang anfragen',
+      'accessReqSub':
+          'Ihr Unternehmen erstellt Ihr Konto. Senden Sie eine Anfrage – nach der Freigabe erhalten Sie Ihre Zugangsdaten per E-Mail.',
+      'accessReqCompanyEmail': 'E-Mail des Unternehmens',
+      'accessReqCompanyEmailHint':
+          'E-Mail, mit der sich Ihr Unternehmen anmeldet',
+      'accessReqCompanyEmailHelp':
+          'Fragen Sie Ihre Führungskraft nach der E-Mail, mit der sich Ihr Unternehmen bei AlphaTrack anmeldet.',
+      'accessReqYourEmail': 'Ihre E-Mail',
+      'accessReqDesignationOptional': 'Position (optional)',
+      'accessReqMessage': 'Nachricht an das Unternehmen (optional)',
+      'accessReqMessageHint': 'z. B. Ich bin der neue Fahrer ab Montag',
+      'accessReqSend': 'Anfrage senden',
+      'accessReqCodeSent':
+          'Wir haben Ihnen einen Bestätigungscode per E-Mail gesendet.',
+      'accessReqVerifyTitle': 'E-Mail bestätigen',
+      'accessReqVerifySub':
+          'Geben Sie den 6-stelligen Code ein, den wir an @email gesendet haben. Nach der Bestätigung geht Ihre Anfrage an das Unternehmen.',
+      'accessReqVerifyButton': 'Bestätigen & senden',
+      'accessReqResendIn': 'Code erneut senden in @seconds s',
+      'accessReqSentTitle': 'Anfrage gesendet',
+      'accessReqSentBody':
+          'Ihre Anfrage wurde an @company gesendet. Nach der Freigabe erhalten Sie Ihre Zugangsdaten an @email.',
+      'accessReqYourCompany': 'Ihr Unternehmen',
+      'accessReqBackToLogin': 'Zurück zum Login',
+      'accessReqErrCompanyEmail':
+          'Bitte geben Sie die E-Mail-Adresse Ihres Unternehmens ein.',
+      'accessReqErrName':
+          'Bitte geben Sie Ihren vollständigen Namen ein.',
+      'accessReqErrEmail':
+          'Bitte geben Sie eine gültige E-Mail-Adresse ein.',
+      'accessReqErrSameEmail':
+          'Ihre E-Mail muss sich von der E-Mail des Unternehmens unterscheiden.',
+      'accessReqErrPhone':
+          'Bitte geben Sie eine gültige Telefonnummer ein.',
+      'accessReqErrInvalid':
+          'Einige Angaben sind ungültig. Bitte prüfen Sie das Formular.',
+      'accessReqErrCompanyNotFound':
+          'Kein Unternehmen mit dieser E-Mail gefunden. Bitte prüfen Sie die E-Mail, mit der sich Ihr Unternehmen anmeldet.',
+      'accessReqErrAccountExists':
+          'Es gibt bereits ein Konto mit dieser E-Mail. Bitte melden Sie sich an.',
+      'accessReqErrBlocked':
+          'Dieses Unternehmen nimmt keine Zugangsanfragen von dieser E-Mail an.',
+      'accessReqErrPending':
+          'Sie haben bereits eine offene Anfrage. Bitte warten Sie auf die Antwort des Unternehmens.',
+      'accessReqErrInProgress':
+          'Ihre Anfrage wird bereits gesendet. Bitte versuchen Sie es gleich noch einmal.',
+      'accessReqErrNotAwaiting':
+          'Diese Anfrage wartet nicht mehr auf eine Bestätigung. Bitte senden Sie sie erneut.',
+      'accessReqErrOtpInvalid':
+          'Falscher Code. Bitte versuchen Sie es erneut.',
+      'accessReqErrOtpExpired':
+          'Dieser Code ist abgelaufen. Bitte fordern Sie einen neuen an.',
+      'accessReqErrOtpAttempts':
+          'Zu viele falsche Codes. Bitte fordern Sie einen neuen an.',
+      'accessReqErrResendCooldown':
+          'Bitte warten Sie kurz, bevor Sie einen neuen Code anfordern.',
+      'accessReqErrTooMany':
+          'Zu viele Versuche. Bitte versuchen Sie es später erneut.',
       'success': 'Erfolg',
       'overview': 'Übersicht',
       'onbReady': 'Bereit loszulegen?',
@@ -723,12 +893,9 @@ class AppTranslation extends Translations {
           'Erstellen Sie ein neues Passwort für das Konto zu dieser E-Mail-Adresse',
       'loginSub':
           'Melden Sie sich an, um auf Ihre Zeiterfassung und Projektverwaltung zuzugreifen',
-      'signupSub':
-          'Geben Sie Ihre E-Mail ein und erstellen Sie ein Passwort. Wir senden Ihnen einen Link zur Bestätigung Ihres Kontos.',
       'enterPassword': 'Passwort eingeben',
       'forgotPasswordQ': 'Passwort vergessen?',
       'signIn': 'Anmelden',
-      'createAccount': 'Konto erstellen',
       'vPleaseEnterEmail': 'Bitte geben Sie Ihre E-Mail ein',
       'vFillAllFields': 'Bitte füllen Sie alle Felder aus',
       'vValidEmail': 'Bitte geben Sie eine gültige E-Mail-Adresse ein',
@@ -744,8 +911,6 @@ class AppTranslation extends Translations {
       'otpResendFailed': 'Code konnte nicht erneut gesendet werden',
       'otpResendError': 'Fehler beim erneuten Senden des Codes',
       'passwordResetOk': 'Passwort erfolgreich zurückgesetzt',
-      'signupAdminOnly':
-          'Konten werden von Ihrem Administrator erstellt. Bitte wenden Sie sich an Ihren Admin, um Zugang zu erhalten.',
       'takeABreak': 'Pause machen',
       'stopSession': 'Sitzung beenden',
       'onBreak': 'IN PAUSE',
@@ -1114,7 +1279,6 @@ class AppTranslation extends Translations {
       'toUnlockAllFeatures':
           'Einloggen und registrieren, um alle Funktionen zu nutzen!',
       'login': 'Einloggen',
-      'signUp': 'Registrieren',
       'continueAsGuest': 'Als Gast fortfahren',
       'loginToAccessYourTime':
           'Melde dich an, um auf dein Zeiterfassungs- und Projektmanagement-Dashboard zuzugreifen.',
@@ -1426,6 +1590,90 @@ class AppTranslation extends Translations {
       'submitting': 'Wird eingereicht...',
     },
     'arabic': {
+      // Account deletion (App Store 5.1.1(v))
+      'deleteAccSub':
+          'سيؤدي هذا إلى حذف حسابك في AlphaTrack نهائيًا. لا يمكن التراجع عن ذلك.',
+      'deleteAccPoint1':
+          'يتم مسح اسمك وبريدك الإلكتروني ورقم هاتفك وصورة ملفك الشخصي.',
+      'deleteAccPoint2':
+          'يتم تسجيل خروجك من جميع الأجهزة ولن تتمكن من تسجيل الدخول مرة أخرى.',
+      'deleteAccPoint3':
+          'لن تتلقى أي إشعارات بعد الآن.',
+      'deleteAccPoint4':
+          'سجلات العمل التي يلزم صاحب العمل الاحتفاظ بها (مثل ساعات العمل والإجازات والرواتب) تبقى لدى صاحب العمل دون بياناتك الشخصية.',
+      'deleteAccPasswordHint':
+          'أدخل كلمة المرور للتأكيد',
+      'deleteAccButton':
+          'حذف حسابي',
+      'deleteAccConfirmTitle':
+          'حذف حسابك؟',
+      'deleteAccConfirmBody':
+          'سيتم حذف حسابك نهائيًا. لا يمكن التراجع عن ذلك.',
+      'deleteAccDone':
+          'تم حذف حسابك.',
+      'deleteAccWrongPassword':
+          'كلمة المرور غير صحيحة. يرجى المحاولة مرة أخرى.',
+      'deleteAccSessionExpired':
+          'انتهت جلستك. يرجى تسجيل الدخول مرة أخرى ثم حذف حسابك.',
+      'deleteAccFailed':
+          'تعذّر حذف حسابك. يرجى المحاولة مرة أخرى.',
+      'deleteAccSignInFirst':
+          'يرجى تسجيل الدخول لحذف حسابك.',
+      'deleteAccEnterPassword':
+          'يرجى إدخال كلمة المرور.',
+      // Employee access requests (replaces self sign-up)
+      'requestAccess': 'طلب الوصول',
+      'accessReqSub':
+          'تقوم شركتك بإنشاء حسابك. أرسل إليها طلبًا وستصلك بيانات تسجيل الدخول عبر البريد الإلكتروني بعد الموافقة.',
+      'accessReqCompanyEmail': 'البريد الإلكتروني للشركة',
+      'accessReqCompanyEmailHint': 'البريد الذي تسجّل به شركتك الدخول',
+      'accessReqCompanyEmailHelp':
+          'اطلب من مديرك البريد الإلكتروني الذي تستخدمه شركتك لتسجيل الدخول إلى AlphaTrack.',
+      'accessReqYourEmail': 'بريدك الإلكتروني',
+      'accessReqDesignationOptional': 'المنصب (اختياري)',
+      'accessReqMessage': 'رسالة إلى الشركة (اختياري)',
+      'accessReqMessageHint':
+          'مثال: أنا السائق الجديد وأبدأ يوم الاثنين',
+      'accessReqSend': 'إرسال الطلب',
+      'accessReqCodeSent': 'أرسلنا رمز تحقق إلى بريدك الإلكتروني.',
+      'accessReqVerifyTitle': 'تأكيد بريدك الإلكتروني',
+      'accessReqVerifySub':
+          'أدخل الرمز المكوّن من 6 أرقام الذي أرسلناه إلى @email. يُرسل طلبك إلى الشركة بعد تأكيد بريدك.',
+      'accessReqVerifyButton': 'تأكيد وإرسال',
+      'accessReqResendIn': 'إعادة إرسال الرمز خلال @seconds ث',
+      'accessReqSentTitle': 'تم إرسال الطلب',
+      'accessReqSentBody':
+          'تم إرسال طلبك إلى @company. بعد الموافقة ستصلك بيانات تسجيل الدخول على @email.',
+      'accessReqYourCompany': 'شركتك',
+      'accessReqBackToLogin': 'العودة إلى تسجيل الدخول',
+      'accessReqErrCompanyEmail': 'يرجى إدخال البريد الإلكتروني لشركتك.',
+      'accessReqErrName': 'يرجى إدخال اسمك الكامل.',
+      'accessReqErrEmail': 'يرجى إدخال بريد إلكتروني صالح.',
+      'accessReqErrSameEmail':
+          'يجب أن يختلف بريدك الإلكتروني عن بريد الشركة.',
+      'accessReqErrPhone': 'يرجى إدخال رقم هاتف صالح.',
+      'accessReqErrInvalid':
+          'بعض البيانات غير صالحة. يرجى مراجعة النموذج.',
+      'accessReqErrCompanyNotFound':
+          'لم يتم العثور على شركة بهذا البريد. يرجى التحقق من البريد الذي تسجّل به شركتك الدخول.',
+      'accessReqErrAccountExists':
+          'يوجد حساب بهذا البريد الإلكتروني بالفعل. يرجى تسجيل الدخول.',
+      'accessReqErrBlocked':
+          'هذه الشركة لا تقبل طلبات الوصول من هذا البريد الإلكتروني.',
+      'accessReqErrPending':
+          'لديك طلب قيد الانتظار بالفعل. يرجى انتظار رد الشركة.',
+      'accessReqErrInProgress':
+          'جارٍ إرسال طلبك بالفعل. يرجى المحاولة بعد قليل.',
+      'accessReqErrNotAwaiting':
+          'هذا الطلب لم يعد بانتظار التحقق. يرجى إرساله مرة أخرى.',
+      'accessReqErrOtpInvalid': 'رمز غير صحيح. يرجى المحاولة مرة أخرى.',
+      'accessReqErrOtpExpired':
+          'انتهت صلاحية هذا الرمز. يرجى طلب رمز جديد.',
+      'accessReqErrOtpAttempts':
+          'محاولات خاطئة كثيرة. يرجى طلب رمز جديد.',
+      'accessReqErrResendCooldown':
+          'يرجى الانتظار قليلًا قبل طلب رمز جديد.',
+      'accessReqErrTooMany': 'محاولات كثيرة. يرجى المحاولة لاحقًا.',
       'success': 'نجاح',
       'overview': 'نظرة عامة',
       'onbReady': 'هل أنت مستعد للبدء؟',
@@ -1445,12 +1693,9 @@ class AppTranslation extends Translations {
           'أدخل بريدك الإلكتروني وسنرسل لك رابطاً لإعادة تعيين كلمة المرور',
       'resetSub': 'أنشئ كلمة مرور جديدة لحسابك المرتبط بهذا البريد الإلكتروني',
       'loginSub': 'سجّل الدخول للوصول إلى لوحة تتبع الوقت وإدارة المشاريع',
-      'signupSub':
-          'أدخل بريدك الإلكتروني وأنشئ كلمة مرور. سنرسل لك رابطاً لتأكيد حسابك.',
       'enterPassword': 'أدخل كلمة المرور',
       'forgotPasswordQ': 'نسيت كلمة المرور؟',
       'signIn': 'تسجيل الدخول',
-      'createAccount': 'إنشاء حساب',
       'vPleaseEnterEmail': 'يرجى إدخال بريدك الإلكتروني',
       'vFillAllFields': 'يرجى ملء جميع الحقول',
       'vValidEmail': 'يرجى إدخال بريد إلكتروني صالح',
@@ -1466,8 +1711,6 @@ class AppTranslation extends Translations {
       'otpResendFailed': 'فشل إعادة إرسال الرمز',
       'otpResendError': 'حدث خطأ أثناء إعادة إرسال الرمز',
       'passwordResetOk': 'تمت إعادة تعيين كلمة المرور',
-      'signupAdminOnly':
-          'يتم إنشاء الحسابات بواسطة المسؤول. يرجى التواصل مع المسؤول للحصول على صلاحية الوصول.',
       'takeABreak': 'خذ استراحة',
       'stopSession': 'إنهاء الجلسة',
       'onBreak': 'في استراحة',
@@ -1813,7 +2056,6 @@ class AppTranslation extends Translations {
       'readyToGetStarted': 'هل أنت جاهز للبدء؟',
       'toUnlockAllFeatures': 'سجّل الدخول أو أنشئ حسابًا لاستخدام جميع الميزات',
       'login': 'تسجيل الدخول',
-      'signUp': 'إنشاء حساب',
       'continueAsGuest': 'المتابعة كضيف',
       'loginToAccessYourTime':
           'سجّل الدخول للوصول إلى لوحة تتبع الوقت وإدارة المشاريع',
@@ -2111,6 +2353,93 @@ class AppTranslation extends Translations {
       'submitting': 'جارٍ الإرسال...',
     },
     'romanian': {
+      // Account deletion (App Store 5.1.1(v))
+      'deleteAccSub':
+          'Contul tău AlphaTrack va fi șters definitiv. Acțiunea nu poate fi anulată.',
+      'deleteAccPoint1':
+          'Numele, e-mailul, numărul de telefon și fotografia de profil sunt șterse.',
+      'deleteAccPoint2':
+          'Ești deconectat de pe toate dispozitivele și nu te mai poți autentifica.',
+      'deleteAccPoint3':
+          'Nu mai primești notificări.',
+      'deleteAccPoint4':
+          'Evidențele de muncă pe care angajatorul este obligat să le păstreze (ore lucrate, concedii, salarizare) rămân la angajator fără datele tale personale.',
+      'deleteAccPasswordHint':
+          'Introdu parola pentru confirmare',
+      'deleteAccButton':
+          'Șterge contul meu',
+      'deleteAccConfirmTitle':
+          'Ștergi contul?',
+      'deleteAccConfirmBody':
+          'Contul tău va fi șters definitiv. Acțiunea nu poate fi anulată.',
+      'deleteAccDone':
+          'Contul tău a fost șters.',
+      'deleteAccWrongPassword':
+          'Parolă incorectă. Încearcă din nou.',
+      'deleteAccSessionExpired':
+          'Sesiunea a expirat. Autentifică-te din nou, apoi șterge contul.',
+      'deleteAccFailed':
+          'Contul nu a putut fi șters. Încearcă din nou.',
+      'deleteAccSignInFirst':
+          'Autentifică-te pentru a-ți șterge contul.',
+      'deleteAccEnterPassword':
+          'Introdu parola.',
+      // Employee access requests (replaces self sign-up)
+      'requestAccess': 'Solicită acces',
+      'accessReqSub':
+          'Compania ta îți creează contul. Trimite-i o cerere și vei primi datele de autentificare pe e-mail după aprobare.',
+      'accessReqCompanyEmail': 'E-mailul companiei',
+      'accessReqCompanyEmailHint':
+          'E-mailul cu care se autentifică compania',
+      'accessReqCompanyEmailHelp':
+          'Cere-i managerului e-mailul pe care compania îl folosește pentru autentificarea în AlphaTrack.',
+      'accessReqYourEmail': 'E-mailul tău',
+      'accessReqDesignationOptional': 'Funcție (opțional)',
+      'accessReqMessage': 'Mesaj pentru companie (opțional)',
+      'accessReqMessageHint': 'ex. Sunt noul șofer și încep luni',
+      'accessReqSend': 'Trimite cererea',
+      'accessReqCodeSent':
+          'Ți-am trimis un cod de verificare pe e-mail.',
+      'accessReqVerifyTitle': 'Verifică e-mailul',
+      'accessReqVerifySub':
+          'Introdu codul de 6 cifre trimis la @email. Cererea ajunge la companie după ce e-mailul este verificat.',
+      'accessReqVerifyButton': 'Verifică și trimite',
+      'accessReqResendIn': 'Retrimite codul în @seconds s',
+      'accessReqSentTitle': 'Cerere trimisă',
+      'accessReqSentBody':
+          'Cererea ta a fost trimisă către @company. După aprobare vei primi datele de autentificare la @email.',
+      'accessReqYourCompany': 'compania ta',
+      'accessReqBackToLogin': 'Înapoi la autentificare',
+      'accessReqErrCompanyEmail':
+          'Introdu adresa de e-mail a companiei.',
+      'accessReqErrName': 'Introdu numele complet.',
+      'accessReqErrEmail': 'Introdu o adresă de e-mail validă.',
+      'accessReqErrSameEmail':
+          'E-mailul tău trebuie să fie diferit de e-mailul companiei.',
+      'accessReqErrPhone': 'Introdu un număr de telefon valid.',
+      'accessReqErrInvalid':
+          'Unele date nu sunt valide. Verifică formularul.',
+      'accessReqErrCompanyNotFound':
+          'Nu am găsit nicio companie cu acest e-mail. Verifică e-mailul cu care se autentifică compania.',
+      'accessReqErrAccountExists':
+          'Există deja un cont cu acest e-mail. Te rugăm să te autentifici.',
+      'accessReqErrBlocked':
+          'Această companie nu acceptă cereri de acces de la acest e-mail.',
+      'accessReqErrPending':
+          'Ai deja o cerere în așteptare. Așteaptă răspunsul companiei.',
+      'accessReqErrInProgress':
+          'Cererea ta este deja în curs de trimitere. Încearcă din nou în câteva momente.',
+      'accessReqErrNotAwaiting':
+          'Această cerere nu mai așteaptă verificarea. Trimite-o din nou.',
+      'accessReqErrOtpInvalid': 'Cod incorect. Încearcă din nou.',
+      'accessReqErrOtpExpired':
+          'Acest cod a expirat. Solicită unul nou.',
+      'accessReqErrOtpAttempts':
+          'Prea multe coduri incorecte. Solicită unul nou.',
+      'accessReqErrResendCooldown':
+          'Așteaptă puțin înainte de a solicita un cod nou.',
+      'accessReqErrTooMany':
+          'Prea multe încercări. Încearcă din nou mai târziu.',
       'success': 'Succes',
       'overview': 'Prezentare generală',
       'onbReady': 'Gata să începi?',
@@ -2132,12 +2461,9 @@ class AppTranslation extends Translations {
           'Creează o parolă nouă pentru contul asociat acestei adrese de e-mail',
       'loginSub':
           'Conectează-te pentru a accesa panoul de urmărire a timpului și management al proiectelor',
-      'signupSub':
-          'Introdu e-mailul și creează o parolă. Îți vom trimite un link pentru verificarea contului.',
       'enterPassword': 'Introdu parola',
       'forgotPasswordQ': 'Ai uitat parola?',
       'signIn': 'Conectare',
-      'createAccount': 'Creează cont',
       'vPleaseEnterEmail': 'Te rugăm să introduci e-mailul',
       'vFillAllFields': 'Te rugăm să completezi toate câmpurile',
       'vValidEmail': 'Te rugăm să introduci o adresă de e-mail validă',
@@ -2153,8 +2479,6 @@ class AppTranslation extends Translations {
       'otpResendFailed': 'Retrimiterea codului a eșuat',
       'otpResendError': 'Eroare la retrimiterea codului',
       'passwordResetOk': 'Parola a fost resetată',
-      'signupAdminOnly':
-          'Conturile sunt create de administrator. Contactează administratorul pentru acces.',
       'takeABreak': 'Ia o pauză',
       'stopSession': 'Oprește sesiunea',
       'onBreak': 'ÎN PAUZĂ',
@@ -2514,7 +2838,6 @@ class AppTranslation extends Translations {
       'toUnlockAllFeatures':
           'Autentificați-vă sau creați un cont pentru a folosi toate funcțiile',
       'login': 'Autentificare',
-      'signUp': 'Înregistrare',
       'continueAsGuest': 'Continuați ca oaspete',
       'loginToAccessYourTime':
           'Autentificați-vă pentru a accesa panoul de timp și proiecte',
