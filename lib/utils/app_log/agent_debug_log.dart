@@ -10,6 +10,9 @@ void agentDebugLog(
   String hypothesisId, [
   Map<String, Object?> data = const {},
 ]) {
+  // Debug builds only: release builds must not open network connections
+  // to a local debugging endpoint.
+  if (!kDebugMode) return;
   // #region agent log
   try {
     debugPrint('AGENT_DEBUG [$hypothesisId] $location $message $data');

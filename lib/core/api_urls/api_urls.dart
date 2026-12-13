@@ -5,14 +5,18 @@ class ApiUrls {
   static const String baseUrl = "${liveDomain}api/v1";
   static const String employeeLogin = "$baseUrl/auth/employee-login";
   static const String refreshToken = "$baseUrl/auth/refresh-token";
-  // TODO(backend): confirm the registration endpoint path/contract. Best guess
-  // based on the existing /auth/* routes; adjust if the API differs.
-  static const String register = "$baseUrl/auth/register";
+  // Employee access requests (no account yet): the person asks a company,
+  // identified by the email it signs in with, to create their account.
+  static const String accessRequest = "$baseUrl/access-requests";
+  static const String accessRequestVerify = "$baseUrl/access-requests/verify";
+  static const String accessRequestResendOtp =
+      "$baseUrl/access-requests/resend-otp";
   static const String verifyAccount = "$baseUrl/auth/verify-account";
   static const String resendOtp = "$baseUrl/auth/resend-otp";
   static const String forgotPassword = "$baseUrl/auth/forget-password";
   static const String resetPassword = "$baseUrl/auth/reset-password";
   static const String changePasswrod = "$baseUrl/auth/change-password";
+  static const String deleteAccount = "$baseUrl/auth/delete-account";
 
   static const String allProject = "$baseUrl/project";
   static const String projectStanding = "$baseUrl/project/standing";
